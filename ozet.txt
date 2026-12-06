@@ -1,0 +1,11 @@
+Gen / referans kayıt	CYP1A2 / NM_001008720.1
+Mutasyon (DNA)	c.1117C>T
+Kodon değişimi	CGA -> TGA (373. kodon)
+Mutasyon (protein)	p.R373*
+Normal enzim (aa)	512
+Mutant enzim (aa)	372
+Kaybolan kısım (%)	27.3
+Hem bağlanma bölgesi	447-456 (C454), mutantta yok
+Yavaş metabolizörde Cmax artışı (kat)	7.5
+Yavaş metabolizörde AUC artışı (kat)	9.7
+65 beagle'da T alel sıklığı	0.39
